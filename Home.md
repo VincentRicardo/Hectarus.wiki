@@ -14,3 +14,6 @@ Desain pada PCB dilakukan perubahan pada tegangan input VCC PCA9685 yang diharus
 <img width="546" height="525" alt="image" src="https://github.com/user-attachments/assets/09f28eb9-7376-44e2-8ab9-19ad1326dc35" />
 
 <img width="1196" height="583" alt="image" src="https://github.com/user-attachments/assets/568fe9fb-efff-4ba3-9f37-1150f2b44b6b" />
+
+Wiring untuk setiap servo pada PCA9685 dapat dilihat pada gambar dibawah.
+<img width="1297" height="410" alt="image" src="https://github.com/user-attachments/assets/a1ba629f-1db1-4272-8d56-4723c8ec7c42" />
